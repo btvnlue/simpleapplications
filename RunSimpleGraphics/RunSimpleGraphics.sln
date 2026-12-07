@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RunSimpleGraphics", "RunSimpleGraphics.vcxproj", "{425777B1-B223-4CA0-96E6-D760EB0FE7F8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RunGraphicsProvider", "..\RunGraphicsProvider\RunGraphicsProvider.vcxproj", "{CF0FD426-4529-4BF2-B73B-523CB166CD54}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GraphicsProviderST", "..\GraphicsProviderST\GraphicsProviderST.vcxproj", "{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GraphicsRecieverST", "..\GraphicsRecieverST\GraphicsRecieverST.vcxproj", "{4CC74C3F-D76C-4F01-B78D-AA23CA386169}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Debug|x64.ActiveCfg = Debug|x64
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Debug|x64.Build.0 = Debug|x64
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Debug|x86.ActiveCfg = Debug|Win32
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Debug|x86.Build.0 = Debug|Win32
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Release|x64.ActiveCfg = Release|x64
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Release|x64.Build.0 = Release|x64
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Release|x86.ActiveCfg = Release|Win32
+		{425777B1-B223-4CA0-96E6-D760EB0FE7F8}.Release|x86.Build.0 = Release|Win32
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Debug|x64.ActiveCfg = Debug|x64
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Debug|x64.Build.0 = Debug|x64
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Debug|x86.ActiveCfg = Debug|Win32
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Debug|x86.Build.0 = Debug|Win32
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Release|x64.ActiveCfg = Release|x64
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Release|x64.Build.0 = Release|x64
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Release|x86.ActiveCfg = Release|Win32
+		{CF0FD426-4529-4BF2-B73B-523CB166CD54}.Release|x86.Build.0 = Release|Win32
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Debug|x64.ActiveCfg = Debug|x64
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Debug|x64.Build.0 = Debug|x64
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Debug|x86.ActiveCfg = Debug|Win32
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Debug|x86.Build.0 = Debug|Win32
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Release|x64.ActiveCfg = Release|x64
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Release|x64.Build.0 = Release|x64
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Release|x86.ActiveCfg = Release|Win32
+		{5F24E3C9-DF5E-4DDE-BA01-CB6902FBBD88}.Release|x86.Build.0 = Release|Win32
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Debug|x64.ActiveCfg = Debug|x64
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Debug|x64.Build.0 = Debug|x64
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Debug|x86.ActiveCfg = Debug|Win32
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Debug|x86.Build.0 = Debug|Win32
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Release|x64.ActiveCfg = Release|x64
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Release|x64.Build.0 = Release|x64
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Release|x86.ActiveCfg = Release|Win32
+		{4CC74C3F-D76C-4F01-B78D-AA23CA386169}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4A0FA5F7-605E-4EEE-B5ED-7B3952556EE2}
+	EndGlobalSection
+EndGlobal
